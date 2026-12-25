@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Standard App.json",
+  "description": "Structural schema v1.0 for an application blueprint. It validates the required top-level structure and data types while allowing nested sections to be defined incrementally.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "app",
+    "metadata",
+    "configuration",
+    "platform",
+    "design",
+    "layout",
+    "navigation",
+    "pages",
+    "components",
+    "features",
+    "interactions",
+    "states",
+    "data",
+    "integrations",
+    "permissions",
+    "responsive",
+    "accessibility",
+    "validation",
+    "dependencies"
+  ],
+  "properties": {
+    "app": { "$ref": "#/$defs/objectSection", "description": "Application identity and purpose." },
+    "metadata": { "$ref": "#/$defs/objectSection", "description": "Blueprint metadata and version information." },
+    "configuration": { "$ref": "#/$defs/objectSection", "description": "Global application configuration." },
+    "platform": { "$ref": "#/$defs/objectSection", "description": "Target platforms and runtime environment." },
+    "design": { "$ref": "#/$defs/objectSection", "description": "Design system references and visual direction." },
+    "layout": { "$ref": "#/$defs/objectSection", "description": "Application shell and layout rules." },
+    "navigation": { "$ref": "#/$defs/objectSection", "description": "Navigation model and route structure." },
+    "pages": { "$ref": "#/$defs/objectCollection", "description": "Page definitions." },
+    "components": { "$ref": "#/$defs/objectCollection", "description": "Reusable UI component definitions." },
+    "features": { "$ref": "#/$defs/objectCollection", "description": "Application feature definitions." },
+    "interactions": { "$ref": "#/$defs/objectCollection", "description": "User interactions and event behavior." },
+    "states": { "$ref": "#/$defs/objectSection", "description": "Application and UI state definitions." },
+    "data": { "$ref": "#/$defs/objectSection", "description": "Data requirements and source references." },
+    "integrations": { "$ref": "#/$defs/objectCollection", "description": "External service and platform integrations." },
+    "permissions": { "$ref": "#/$defs/objectSection", "description": "Roles, access rules, and permissions." },
+    "responsive": { "$ref": "#/$defs/objectSection", "description": "Responsive behavior and breakpoints." },
+    "accessibility": { "$ref": "#/$defs/objectSection", "description": "Accessibility requirements." },
+    "validation": { "$ref": "#/$defs/objectSection", "description": "Blueprint validation settings and constraints." },
+    "dependencies": {
+      "type": "array",
+      "description": "References to required files, modules, or other dependencies.",
+      "items": {
+        "oneOf": [
+          { "type": "string" },
+          { "type": "object" }
+        ]
+      }
+    }
+  },
+  "$defs": {
+    "objectSection": {
+      "type": "object",
+      "description": "An extensible object section. Nested properties may be specified by future schema versions."
+    },
+    "objectCollection": {
+      "type": "array",
+      "items": { "type": "object" }
+    }
+  }
+}
