@@ -119,7 +119,7 @@
       "text": "TRX",
       "case": "uppercase",
       "font_family": null,
-      "font_family_status": "unknown_from_raster_reference",
+      "font_family_status": "not_applicable_custom_vector_lettering",
       "style": "custom heavy geometric letterforms",
       "weight": "bold",
       "baseline": "shared horizontal alignment",
@@ -130,7 +130,27 @@
         "R": "geometric bowl with a distinct diagonal leg, represented by a transparent cut-out",
         "X": "bold intersecting diagonal structure, represented by a transparent cut-out"
       },
-      "strict_rule": "Do not render TRX as overlaid text, white printed text, or a separate wordmark. The letters must be transparent openings through the black fruit shape."
+      "strict_rule": "Do not render TRX as overlaid text, white printed text, or a separate wordmark. The letters must be transparent openings through the black fruit shape.",
+      "rendering_mode": "vector_paths_not_live_text",
+      "font_policy": {
+        "font_substitution": false,
+        "font_generation": false,
+        "live_text_rendering": false,
+        "text_to_outline_conversion": "not_applicable_existing_paths_are_authoritative"
+      },
+      "geometry_policy": {
+        "geometry_status": "locked_to_approved_reference",
+        "preserve_original_letter_shapes": true,
+        "preserve_letter_proportions": true,
+        "preserve_stroke_mass": true,
+        "preserve_diagonal_angles": true,
+        "preserve_letter_spacing": true,
+        "preserve_baseline": true,
+        "allow_redrawing": false,
+        "allow_simplification": false,
+        "allow_automatic_correction": false,
+        "allow_optical_restylization": false
+      }
     },
     "color": {
       "palette": [
@@ -166,8 +186,8 @@
       "surface": "flat, without texture or dimensional effects"
     },
     "prompt": {
-      "master_prompt": "Use the supplied image as the controlling visual reference and faithfully reconstruct the same logo, not a new interpretation. Create one solid pure-black (#000000) Apple-inspired fruit silhouette on a transparent 1:1 square canvas. Match the reference's centered, compact composition and tight vertical extent. Preserve the broad organic fruit body, shallow upper central dip, rounded shoulders, full lower lobes, bottom central indentation, and distinctive inward bite-like concavity on the upper-right contour. Place one detached, curved, tapered black leaf above the fruit, slightly right of the canvas center, with a small transparent gap. Integrate the uppercase letters TRX into the lower-middle fruit body as bold custom geometric transparent cut-outs. The letters are holes through the black silhouette: not overlaid text, not white printed text, and not a separate wordmark. Preserve their shared horizontal band, heavy proportions, tight spacing, and relationship to the fruit contour as visible in the reference. Use only one flat black fill and transparency. Do not add other colors, gradients, shadows, outlines, 3D effects, texture, extra text, borders, containers, mockups, or decoration. Prioritize tracing and matching the reference silhouette, letter cut-outs, relative positions, proportions, and negative space over stylistic enhancement.",
-      "negative_prompt": "new logo concept, generic apple icon, different apple silhouette, altered bite, attached leaf, extra leaf, stem, extra symbols, separate TRX text, black TRX lettering, white printed TRX lettering, incorrect letter order, thin typography, serif typography, playful rounded typography, tagline, extra wording, colored artwork, gray artwork, gradient, shadow, glow, bevel, 3D, metallic, glossy, outline-only logo, texture, background scene, opaque background, circle badge, shield, border, frame, mockup, watermark, excessive padding, cropped leaf, cropped fruit, altered proportions",
+      "master_prompt": "Use the supplied image as the controlling visual reference and faithfully reconstruct the same logo, not a new interpretation. Create one solid pure-black (#000000) Apple-inspired fruit silhouette on a transparent 1:1 square canvas. Match the reference's centered, compact composition and tight vertical extent. Preserve the broad organic fruit body, shallow upper central dip, rounded shoulders, full lower lobes, bottom central indentation, and distinctive inward bite-like concavity on the upper-right contour. Place one detached, curved, tapered black leaf above the fruit, slightly right of the canvas center, with a small transparent gap. Integrate the uppercase letters TRX into the lower-middle fruit body as bold custom geometric transparent cut-outs. The letters are holes through the black silhouette: not overlaid text, not white printed text, and not a separate wordmark. Preserve their shared horizontal band, heavy proportions, tight spacing, and relationship to the fruit contour as visible in the reference. Use only one flat black fill and transparency. Do not add other colors, gradients, shadows, outlines, 3D effects, texture, extra text, borders, containers, mockups, or decoration. Prioritize tracing and matching the reference silhouette, letter cut-outs, relative positions, proportions, and negative space over stylistic enhancement. Typography geometry is immutable: use the exact custom TRX letter shapes from the controlling reference or approved master SVG paths. Do not typeset, substitute a font, redraw, simplify, correct, restyle, resize, or reposition individual letters. Preserve the exact T-R-X order, shared baseline, proportions, spacing, diagonal geometry, and letter-band position. The letters must remain true transparent vector cut-outs through the fruit silhouette. If approved vector paths are unavailable, do not invent replacement typography; use the reference image as the geometry guide and flag the vector master as requiring manual tracing.",
+      "negative_prompt": "new logo concept, generic apple icon, different apple silhouette, altered bite, attached leaf, extra leaf, stem, extra symbols, separate TRX text, black TRX lettering, white printed TRX lettering, incorrect letter order, thin typography, serif typography, playful rounded typography, tagline, extra wording, colored artwork, gray artwork, gradient, shadow, glow, bevel, 3D, metallic, glossy, outline-only logo, texture, background scene, opaque background, circle badge, shield, border, frame, mockup, watermark, excessive padding, cropped leaf, cropped fruit, altered proportions, font substitution, live text, typeset TRX, redesigned letters, altered letter proportions, altered letter spacing, changed baseline, changed diagonal angles, simplified letterforms, optical correction, independently repositioned letters, white-filled letter shapes",
       "generation_instructions": [
         "Use the uploaded reference image as the primary and controlling image reference.",
         "Trace the outer fruit silhouette and detached leaf before constructing the internal letter cut-outs.",
@@ -175,7 +195,10 @@
         "Keep the artwork pure black and the exterior canvas transparent.",
         "Match the original 400x400 composition; do not automatically add generous padding.",
         "Do not invent a font family, hidden brand meaning, or unobserved design element.",
-        "For exact fidelity, prefer vector tracing or manual Bézier reconstruction over text-to-image generation alone."
+        "For exact fidelity, prefer vector tracing or manual Bézier reconstruction over text-to-image generation alone.",
+        "Treat TRX as immutable custom vector geometry, not editable typography; never substitute or generate a font.",
+        "Preserve the exact letter order, proportions, spacing, baseline, diagonal relationships, and placement shown in the reference.",
+        "Use approved master SVG letter paths when available. If they are not available, do not claim exact vector fidelity; require tracing or manual Bézier reconstruction before production approval."
       ],
       "fidelity_requirements": [
         "One detached leaf above the fruit.",
@@ -185,7 +208,9 @@
         "One-color black artwork only.",
         "Transparent background.",
         "Square 1:1 canvas with the reference's tight vertical composition.",
-        "No unrequested visual additions or redesign."
+        "No unrequested visual additions or redesign.",
+        "TRX letter geometry is locked to the approved reference/master paths; no font substitution, redrawing, simplification, or independent repositioning.",
+        "TRX remains true transparent negative space with alpha 0, not white-filled artwork or overlaid text."
       ]
     },
     "output_specifications": {
@@ -199,7 +224,9 @@
           "Use editable vector paths for the fruit and leaf.",
           "Represent TRX as compound-path cut-outs or an equivalent true transparent knockout.",
           "Preserve the silhouette and negative-space relationships.",
-          "Do not embed a raster image as the only content of the SVG."
+          "Do not embed a raster image as the only content of the SVG.",
+          "Store the approved T, R, and X letter cut-out geometry as reusable vector paths; do not regenerate the letterforms from a font.",
+          "Use a true knockout construction (compound paths with an appropriate fill rule or boolean subtraction) so the letter openings remain transparent."
         ]
       },
       "raster_exports": [
@@ -247,15 +274,97 @@
           "id": "vector_quality",
           "criterion": "Final SVG contains editable paths and scales cleanly.",
           "required_for_production": true
+        },
+        {
+          "id": "typography_geometry_lock",
+          "criterion": "T, R, and X retain the reference letter geometry, order, proportions, spacing, baseline, and diagonal relationships without font substitution or redrawing.",
+          "required": true
+        },
+        {
+          "id": "true_letter_cutouts",
+          "criterion": "TRX consists of genuine transparent vector cut-outs through the fruit silhouette, not white-filled shapes or overlaid text.",
+          "required": true
         }
       ],
       "known_limits": [
         "The supplied reference is a 400x400 raster image, not the original vector artwork.",
         "The exact original font family cannot be established from the raster reference.",
         "Approximate pixel bounds do not replace tracing exact Bézier contours.",
-        "This JSON is a design specification and cannot guarantee pixel-identical output from an image generator."
+        "This JSON is a design specification and cannot guarantee pixel-identical output from an image generator.",
+        "Typography Geometry Lock defines preservation rules but cannot guarantee exact geometry until approved master SVG letter paths are created from the reference."
       ],
       "final_acceptance_rule": "Accept the logo only after a side-by-side comparison with the source image confirms that all required fidelity checks pass."
+    },
+    "typography_lock": {
+      "enabled": true,
+      "mode": "immutable_custom_vector_letterforms",
+      "text_content": "TRX",
+      "text_case": "uppercase",
+      "source_of_truth": {
+        "priority": [
+          "approved_master_svg_letter_paths",
+          "supplied_reference_image"
+        ],
+        "master_svg_status": "required_for_production",
+        "path_asset_present_in_repository_specification": false,
+        "instruction": "Use the approved master SVG paths when available. Until those paths exist, treat the supplied reference image as the controlling geometry and do not invent replacement letterforms."
+      },
+      "letter_constraints": {
+        "T": {
+          "construction": "custom geometric T negative-space cut-out",
+          "preserve_reference_shape": true,
+          "preserve_width_height_proportion": true,
+          "allow_font_replacement": false
+        },
+        "R": {
+          "construction": "custom geometric R with distinct bowl and diagonal leg negative-space cut-out",
+          "preserve_reference_shape": true,
+          "preserve_bowl_and_leg_relationship": true,
+          "allow_font_replacement": false
+        },
+        "X": {
+          "construction": "custom intersecting diagonal X negative-space cut-out",
+          "preserve_reference_shape": true,
+          "preserve_diagonal_relationship": true,
+          "allow_font_replacement": false
+        }
+      },
+      "layout_constraints": {
+        "letter_order": "T-R-X",
+        "shared_baseline": true,
+        "preserve_original_alignment": true,
+        "preserve_original_spacing": true,
+        "preserve_original_letter_band_position": true,
+        "preserve_connections_to_exterior_transparency": true
+      },
+      "negative_space": {
+        "construction": "true_transparent_cutouts_through_fruit_silhouette",
+        "vector_method": "compound_path_or_boolean_subtraction",
+        "preserve_alpha_zero": true,
+        "allow_white_fill": false,
+        "allow_overlay_text": false,
+        "allow_separate_wordmark": false
+      },
+      "prohibited_operations": [
+        "replace_custom_letters_with_a_font",
+        "redraw_or_reinterpret_T_R_or_X",
+        "change_letter_width_or_height",
+        "change_letter_spacing_or_baseline",
+        "change_diagonal_angles_or_stroke_mass",
+        "convert_cutouts_into_white_filled_shapes",
+        "move_or_resize_the_letter_band_independently",
+        "modify_the_fruit_silhouette_to_accommodate_new_typography"
+      ],
+      "validation": {
+        "verify_exact_text_content": true,
+        "verify_letter_order": true,
+        "verify_letter_geometry_against_reference": true,
+        "verify_spacing_and_baseline": true,
+        "verify_true_transparency": true,
+        "reject_if_letter_geometry_changes": true,
+        "reject_if_text_is_rendered_as_live_type": true,
+        "production_gate": "Do not approve a production master until the vector letter paths have been traced or manually reconstructed and visually compared with the supplied reference."
+      }
     }
   }
 }
