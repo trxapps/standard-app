@@ -1,0 +1,261 @@
+{
+  "logo": {
+    "metadata": {
+      "name": "Apple The Exchange TRX — Integrated Apple/TRX Symbol",
+      "schema_version": "1.1.0",
+      "status": "reference_specification",
+      "source": {
+        "filename": "logo (1).webp",
+        "dimensions_px": {
+          "width": 400,
+          "height": 400
+        },
+        "format": "WEBP",
+        "color_mode": "RGBA",
+        "background": "transparent"
+      },
+      "measurement_notes": "Coordinates below are approximate visual bounds read from the 400x400 raster reference. They are not original vector path coordinates."
+    },
+    "brand": {
+      "name": "Apple The Exchange TRX",
+      "name_status": "inferred_from_project_context",
+      "tagline": null,
+      "industry": "Apple product retail"
+    },
+    "design_intent": {
+      "type": "integrated_symbol_lettermark",
+      "concept": "An Apple-inspired bitten-fruit silhouette with TRX integrated into its lower body as negative-space letterforms.",
+      "primary_read": "Apple-inspired fruit silhouette",
+      "secondary_read": "TRX monogram",
+      "fidelity_priority": "reference_first",
+      "rule": "Reproduce the supplied reference rather than inventing a new logo concept."
+    },
+    "canvas": {
+      "width_px": 400,
+      "height_px": 400,
+      "aspect_ratio": "1:1",
+      "background": "transparent",
+      "artwork_color": "#000000",
+      "horizontal_alignment": "center",
+      "vertical_extent": "artwork nearly fills the canvas vertically; retain the reference's tight edge spacing",
+      "approximate_artwork_bounds_px": {
+        "left": 40,
+        "top": 0,
+        "right": 360,
+        "bottom": 400
+      }
+    },
+    "composition": {
+      "layout_type": "single_centered_emblem",
+      "orientation": "square",
+      "structure": [
+        "one detached leaf above the fruit",
+        "one dominant solid apple-inspired fruit silhouette",
+        "TRX letterforms cut out of the lower-middle fruit body"
+      ],
+      "visual_hierarchy": [
+        "outer fruit silhouette",
+        "TRX negative-space letterforms",
+        "detached leaf"
+      ],
+      "balance": "Overall centered, with organic asymmetry in the fruit contour balanced by the horizontal TRX letter band.",
+      "spacing": {
+        "leaf_to_fruit": "small visible transparent gap",
+        "letter_band": "integrated into the fruit body; not a separate text line",
+        "outer_margin": "tight, matching the reference"
+      },
+      "alignment": "centered on the square canvas"
+    },
+    "geometry": {
+      "coordinate_system": "400x400 pixels, origin at top-left; x increases rightward and y increases downward.",
+      "leaf": {
+        "approximate_bounds_px": {
+          "left": 194,
+          "top": 0,
+          "right": 268,
+          "bottom": 92
+        },
+        "position": "upper area, slightly right of the canvas center",
+        "shape": "single detached, tapered, curved organic leaf",
+        "fill": "#000000",
+        "must_remain_detached": true
+      },
+      "fruit": {
+        "approximate_bounds_px": {
+          "left": 41,
+          "top": 94,
+          "right": 360,
+          "bottom": 400
+        },
+        "shape": "broad organic fruit body with rounded shoulders, a shallow upper central dip, full lower lobes, and a bottom central indentation",
+        "upper_right_contour": "distinct inward bite-like concavity",
+        "fill": "#000000"
+      },
+      "letter_band": {
+        "approximate_bounds_px": {
+          "left": 40,
+          "top": 219,
+          "right": 335,
+          "bottom": 294
+        },
+        "position": "lower-middle horizontal band of the fruit",
+        "construction": "transparent cut-outs through the black fruit silhouette"
+      },
+      "relationships": [
+        "The leaf is separate from and does not touch the fruit.",
+        "The fruit is the dominant filled shape.",
+        "TRX is carved out of the fruit as negative space.",
+        "Preserve the exact visible connections between letter cut-outs and exterior transparent regions where present in the reference."
+      ]
+    },
+    "symbol": {
+      "subject": "Apple-inspired bitten fruit",
+      "rendering": "solid flat silhouette",
+      "outline": "no separate stroke",
+      "texture": "none",
+      "effects": []
+    },
+    "typography": {
+      "text": "TRX",
+      "case": "uppercase",
+      "font_family": null,
+      "font_family_status": "unknown_from_raster_reference",
+      "style": "custom heavy geometric letterforms",
+      "weight": "bold",
+      "baseline": "shared horizontal alignment",
+      "spacing": "tight and optically integrated",
+      "construction": "negative-space cut-outs in the fruit silhouette",
+      "letter_geometry": {
+        "T": "broad horizontal top bar and substantial vertical stem, represented by a transparent cut-out",
+        "R": "geometric bowl with a distinct diagonal leg, represented by a transparent cut-out",
+        "X": "bold intersecting diagonal structure, represented by a transparent cut-out"
+      },
+      "strict_rule": "Do not render TRX as overlaid text, white printed text, or a separate wordmark. The letters must be transparent openings through the black fruit shape."
+    },
+    "color": {
+      "palette": [
+        {
+          "role": "artwork",
+          "name": "Pure black",
+          "hex": "#000000",
+          "status": "observed"
+        },
+        {
+          "role": "transparent_regions",
+          "value": "alpha 0",
+          "status": "observed"
+        }
+      ],
+      "color_count": 1,
+      "gradients": false,
+      "shadows": false,
+      "background_color": "none"
+    },
+    "visual_style": {
+      "keywords": [
+        "monochrome",
+        "bold",
+        "flat silhouette",
+        "organic outer contour",
+        "geometric negative-space lettering",
+        "high contrast",
+        "integrated mark"
+      ],
+      "line_weight": "solid filled mass; no outline stroke",
+      "symmetry": "approximately centered, not perfectly symmetrical",
+      "surface": "flat, without texture or dimensional effects"
+    },
+    "prompt": {
+      "master_prompt": "Use the supplied image as the controlling visual reference and faithfully reconstruct the same logo, not a new interpretation. Create one solid pure-black (#000000) Apple-inspired fruit silhouette on a transparent 1:1 square canvas. Match the reference's centered, compact composition and tight vertical extent. Preserve the broad organic fruit body, shallow upper central dip, rounded shoulders, full lower lobes, bottom central indentation, and distinctive inward bite-like concavity on the upper-right contour. Place one detached, curved, tapered black leaf above the fruit, slightly right of the canvas center, with a small transparent gap. Integrate the uppercase letters TRX into the lower-middle fruit body as bold custom geometric transparent cut-outs. The letters are holes through the black silhouette: not overlaid text, not white printed text, and not a separate wordmark. Preserve their shared horizontal band, heavy proportions, tight spacing, and relationship to the fruit contour as visible in the reference. Use only one flat black fill and transparency. Do not add other colors, gradients, shadows, outlines, 3D effects, texture, extra text, borders, containers, mockups, or decoration. Prioritize tracing and matching the reference silhouette, letter cut-outs, relative positions, proportions, and negative space over stylistic enhancement.",
+      "negative_prompt": "new logo concept, generic apple icon, different apple silhouette, altered bite, attached leaf, extra leaf, stem, extra symbols, separate TRX text, black TRX lettering, white printed TRX lettering, incorrect letter order, thin typography, serif typography, playful rounded typography, tagline, extra wording, colored artwork, gray artwork, gradient, shadow, glow, bevel, 3D, metallic, glossy, outline-only logo, texture, background scene, opaque background, circle badge, shield, border, frame, mockup, watermark, excessive padding, cropped leaf, cropped fruit, altered proportions",
+      "generation_instructions": [
+        "Use the uploaded reference image as the primary and controlling image reference.",
+        "Trace the outer fruit silhouette and detached leaf before constructing the internal letter cut-outs.",
+        "Construct T, R, and X as transparent negative-space openings through the black fruit shape.",
+        "Keep the artwork pure black and the exterior canvas transparent.",
+        "Match the original 400x400 composition; do not automatically add generous padding.",
+        "Do not invent a font family, hidden brand meaning, or unobserved design element.",
+        "For exact fidelity, prefer vector tracing or manual Bézier reconstruction over text-to-image generation alone."
+      ],
+      "fidelity_requirements": [
+        "One detached leaf above the fruit.",
+        "Apple-inspired outer silhouette with the upper-right bite-like concavity.",
+        "TRX appears as negative-space cut-outs in the lower-middle fruit body.",
+        "The letters remain bold, geometric, and horizontally integrated.",
+        "One-color black artwork only.",
+        "Transparent background.",
+        "Square 1:1 canvas with the reference's tight vertical composition.",
+        "No unrequested visual additions or redesign."
+      ]
+    },
+    "output_specifications": {
+      "master_asset": {
+        "preferred_format": "SVG",
+        "editable": true,
+        "viewBox": "0 0 400 400",
+        "fill": "#000000",
+        "background": "transparent",
+        "requirements": [
+          "Use editable vector paths for the fruit and leaf.",
+          "Represent TRX as compound-path cut-outs or an equivalent true transparent knockout.",
+          "Preserve the silhouette and negative-space relationships.",
+          "Do not embed a raster image as the only content of the SVG."
+        ]
+      },
+      "raster_exports": [
+        {
+          "format": "PNG",
+          "background": "transparent",
+          "use": "digital"
+        },
+        {
+          "format": "WEBP",
+          "background": "transparent",
+          "use": "web delivery"
+        }
+      ],
+      "clear_space": "Create separate padded application exports when needed; do not change the master artwork geometry."
+    },
+    "validation": {
+      "acceptance_checks": [
+        {
+          "id": "outer_silhouette",
+          "criterion": "Fruit outline, upper dip, shoulders, lower lobes, bottom indentation, and upper-right bite match the reference.",
+          "required": true
+        },
+        {
+          "id": "detached_leaf",
+          "criterion": "Leaf position, shape, scale, and gap match the reference.",
+          "required": true
+        },
+        {
+          "id": "trx_negative_space",
+          "criterion": "T, R, and X are transparent cut-outs, not overlaid text.",
+          "required": true
+        },
+        {
+          "id": "composition",
+          "criterion": "Centered square composition and tight vertical extent are preserved.",
+          "required": true
+        },
+        {
+          "id": "color_alpha",
+          "criterion": "Artwork is #000000 and exterior/cut-out transparent regions preserve alpha.",
+          "required": true
+        },
+        {
+          "id": "vector_quality",
+          "criterion": "Final SVG contains editable paths and scales cleanly.",
+          "required_for_production": true
+        }
+      ],
+      "known_limits": [
+        "The supplied reference is a 400x400 raster image, not the original vector artwork.",
+        "The exact original font family cannot be established from the raster reference.",
+        "Approximate pixel bounds do not replace tracing exact Bézier contours.",
+        "This JSON is a design specification and cannot guarantee pixel-identical output from an image generator."
+      ],
+      "final_acceptance_rule": "Accept the logo only after a side-by-side comparison with the source image confirms that all required fidelity checks pass."
+    }
+  }
+}
